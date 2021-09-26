@@ -1,3 +1,5 @@
+https://reactnative.dev/docs/environment-setup
+
 1. Cài Windows Powershell (Admin)
    * Search Windows Powershell. Run bằng quyền Admin
     Chạy lệnh 
@@ -21,6 +23,21 @@
     JAVA_HOME            :   C:\Program Files\Java\jdk-15.0.1
     NVM_HOME             :   C:\Users\quan1\AppData\Roaming\nvm
    ```
+
+3. Add platform-tools to Path
+
+Open the Windows Control Panel.
+
+Click on User Accounts, then click User Accounts again
+
+Click on Change my environment variables
+
+Select the Path variable.
+
+Click Edit.
+Click New and add the path to platform-tools to the list.
+
+```%LOCALAPPDATA%\Android\Sdk\platform-tools```
 
 
     
