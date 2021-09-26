@@ -1,6 +1,7 @@
 1. Cài Windows Powershell (Admin)
    * Search Windows Powershell. Run bằng quyền Admin
-    chạy lệnh 
+    Chạy lệnh 
+
     Bước 1. ```Get-ExecutionPolicy``` Nếu thấy nó trả về Restricted thì qua bước 2
 
     Bước 2. ``` Set-ExecutionPolicy AllSigned``` hoặc ```Set-ExecutionPolicy Bypass -Scope Process```
@@ -14,10 +15,12 @@
 
 
 2. Setup môi trường
+   ```
     ANDROID_HOME         :   C:\Users\quan1\AppData\Local\Android\Sdk 
     ANDROID_SDK_ROOT     :   C:\Users\quan1\AppData\Local\Android\Sdk
     JAVA_HOME            :   C:\Program Files\Java\jdk-15.0.1
     NVM_HOME             :   C:\Users\quan1\AppData\Roaming\nvm
+   ```
 
 
     
